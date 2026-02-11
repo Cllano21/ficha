@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FICHA DE INDICADORES Y METAS · PLAN INSTITUCIONAL</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            background: #f5f7fa;
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem;
+            margin: 0;
+        }
+        .ficha-container {
+            max-width: 1280px;
+            width: 100%;
+            background: white;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            padding: 2rem 1.5rem;
+        }
+        h2 {
+            color: #0b3b5c;
+            border-left: 6px solid #1e88e5;
+            padding-left: 1rem;
+            font-size: 1.9rem;
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 1.25rem;
+            letter-spacing: -0.3px;
+        }
+        .subheader {
+            background: #e3f2fd;
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            font-size: 1rem;
+            color: #0a3144;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            border: 1px solid #bbdefb;
+        }
+        .subheader span {
+            font-weight: 600;
+            color: #01579b;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 2rem;
+            border: 1px solid #b0bec5;
+            font-size: 0.95rem;
+            background: white;
+        }
+        th, td {
+            border: 1px solid #9aa9b7;
+            padding: 0.9rem 0.8rem;
+            vertical-align: top;
+            background-color: white;
+        }
+        th {
+            background-color: #1e3a5f;
+            color: white;
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+        .bg-muted {
+            background-color: #f0f4f8;
+        }
+        .label-cell {
+            background-color: #eef2f5;
+            font-weight: 600;
+            color: #0d3a4c;
+            width: 22%;
+            border-bottom: 1px solid #c0ccd6;
+        }
+        .label-cell-dark {
+            background-color: #d7e0e6;
+            font-weight: 700;
+        }
+        .note {
+            background-color: #fff8e1;
+            font-style: italic;
+            padding: 0.5rem 0.8rem;
+            border-left: 6px solid #ffb74d;
+            margin: 0.5rem 0;
+            color: #4e3e1d;
+        }
+        .inner-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0;
+            background: white;
+        }
+        .inner-table td {
+            border: 1px solid #cbd5e0;
+            padding: 0.65rem;
+            background-color: white;
+        }
+        .inner-table th {
+            background-color: #607d8b;
+            color: white;
+            font-weight: 600;
+        }
+        .center {
+            text-align: center;
+        }
+        .bold {
+            font-weight: 700;
+        }
+        .decimal {
+            font-family: 'Courier New', monospace;
+        }
+        .proyeccion {
+            background-color: #f9fbe7;
+        }
+        .responsable-section {
+            background: #e8eaf6;
+            padding: 1.4rem 1.5rem;
+            border-radius: 12px;
+            margin-top: 1.8rem;
+            border: 1px solid #c5cae9;
+        }
+        .firma-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-top: 1rem;
+        }
+        .firma-item {
+            background: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+            border: 1px solid #cfd8dc;
+        }
+        hr {
+            border: 1px dashed #90a4ae;
+            margin: 2rem 0 1rem;
+        }
+        .sip-nota {
+            font-size: 0.875rem;
+            background: #f1f8e9;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            color: #33691e;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+<div class="ficha-container">
+    <!-- ENCABEZADO PRINCIPAL: igual que en anexo 10.7 -->
+    <h2>📋 FICHA DE INDICADORES Y METAS PARA PLANES INSTITUCIONALES</h2>
+    
+    <!-- DATOS DE RESPONSABILIDAD (extraído de pág 1 y complemento pág 3) -->
+    <div class="subheader">
+        <div><span>Entidad Responsable:</span> [Nombre de la entidad]</div>
+        <div><span>Unidad Responsable:</span> [Dirección / Unidad de planificación]</div>
+        <div><span>Gabinete Sectorial:</span> [Sector correspondiente]</div>
+        <div><span>Fecha elaboración:</span> [DD/MM/AAAA]</div>
+        <div><span>Última actualización:</span> [DD/MM/AAAA]</div>
+    </div>
+    
+    <!-- NOTA DE ACTUALIZACIONES (reseña) -->
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.8rem;">
+        <span class="sip-nota">📌 Reseña de modificaciones: [Breve descripción de cambios o actualizaciones del indicador/meta]</span>
+    </div>
+    
+    <!-- ================================================= -->
+    <!-- TABLA PRINCIPAL - SECCIÓN 1. INDICADOR Y META     -->
+    <!-- ================================================= -->
+    <table>
+        <!-- FILA 1: OBJETIVO ESTRATÉGICO INSTITUCIONAL (1.1) -->
+        <tr>
+            <td colspan="4" style="background-color: #1e3a5f; color: white; font-weight: 700; font-size: 1.1rem;">
+                🔷 1. INDICADOR Y META DEL PLAN INSTITUCIONAL
+            </td>
+        </tr>
+        <tr>
+            <td class="label-cell" style="width: 22%;"><strong>1.1 Objetivo Estratégico Institucional</strong></td>
+            <td colspan="3" style="background-color: #fff;">[Texto del objetivo estratégico]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.2 Nombre del indicador</strong></td>
+            <td colspan="3">[Nombre completo del indicador]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.3 Unidad de medida</strong></td>
+            <td colspan="3">[Porcentaje / número / tasa / etc.]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.4 Definición del indicador</strong></td>
+            <td colspan="3">[Explicación conceptual del indicador]</td>
+        </tr>
+        <tr>
+            <td colspan="4" style="background-color: #fff9c4; border-left: 5px solid #fbc02d;">
+                <span class="bold">📎 Nota para SIPeIP:</span> Este apartado se incluirá en la “Descripción del indicador” (sistematización).
+            </td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.5 Fórmula de cálculo</strong></td>
+            <td colspan="3">[Expresión matemática, ej. (A/B)*100]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.6 Definición de variables relacionadas</strong></td>
+            <td colspan="3">[Variable A: descripción; Variable B: descripción; ...]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.7 Metodología de cálculo</strong></td>
+            <td colspan="3">[Procedimiento, fuentes, periodicidad de recolección]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.8 Limitaciones técnicas</strong></td>
+            <td colspan="3">[Restricciones de datos, cobertura, sesgos]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.9 Fuente de datos</strong></td>
+            <td colspan="3">[Nombre de la base, encuesta, registro administrativo]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.10 Serie histórica del indicador</strong></td>
+            <td colspan="3">
+                [Ej. 2020: 15.2%; 2021: 16.8%; 2022: 17.5%; 2023: 18.0%] 
+            </td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.11 Nombre de la meta</strong></td>
+            <td colspan="3">[Denominación específica de la meta]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.12 Descripción de la meta</strong></td>
+            <td colspan="3">[Detalle cualitativo / cuantitativo de lo que se espera lograr]</td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.13 Periodicidad de la meta</strong></td>
+            <td colspan="3">
+                Año 1: <strong>[anual/semestral/trimestral/mensual]</strong> &nbsp;&nbsp;
+                Año 2: <strong>[    ]</strong> &nbsp;&nbsp;
+                Año 3: <strong>[    ]</strong> &nbsp;&nbsp;
+                Año 4: <strong>[    ]</strong>
+            </td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.14 Comportamiento de datos</strong></td>
+            <td colspan="3">
+                <span style="font-weight: 600;">Discreto / Continuo:</span> [Indicar] <br>
+                <span style="font-weight: 600;">Intervalo Cuatrivial:</span> [especificar] <br>
+                <span style="font-weight: 600;">Intervalo Anual:</span> [especificar]
+            </td>
+        </tr>
+        <tr>
+            <td class="label-cell"><strong>1.15 Patrón de datos</strong></td>
+            <td colspan="3">
+                <span style="font-weight: 600;">Sin tendencia / ascendente / descendente</span><br>
+                Cuatrivial: [patrón] <br>
+                Anual: [patrón]
+            </td>
+        </tr>
+    </table>
+    
+    <!-- ================================================= -->
+    <!-- SECCIÓN 1.16 PROYECCIÓN DE METAS (CUATRIVIAL)     -->
+    <!-- ================================================= -->
+    <table style="margin-top: -1.5rem; border-top: 2px solid #37474f;">
+        <tr>
+            <td colspan="6" style="background-color: #263238; color: white; font-weight: 700;">
+                📊 1.16 Proyección de metas (por el período PND) · Valores con 2 decimales
+            </td>
+        </tr>
+        <tr>
+            <th style="background-color: #455a64; width: 15%;">Periodo</th>
+            <th style="background-color: #455a64; width: 15%;">Línea base</th>
+            <th style="background-color: #455a64; width: 14%;">Año 1</th>
+            <th style="background-color: #455a64; width: 14%;">Año 2</th>
+            <th style="background-color: #455a64; width: 14%;">Año 3</th>
+            <th style="background-color: #455a64; width: 14%;">Año 4</th>
+        </tr>
+        <tr>
+            <td class="center"><strong>Cuatrivial</strong></td>
+            <td class="center decimal">[0.00]</td>
+            <td class="center decimal">[0.00]</td>
+            <td class="center decimal">[0.00]</td>
+            <td class="center decimal">[0.00]</td>
+            <td class="center decimal">[0.00]</td>
+        </tr>
+    </table>
+
+    <!-- TABLA POR AÑO ESPECÍFICO (ejemplo Año 1, tal como aparece en documento pag.2) -->
+    <table style="margin-top: 1.5rem;">
+        <tr>
+            <td colspan="2" style="background-color: #cfd8dc; font-weight: 700; font-size: 1rem; color: #1e2e3b;">
+                ⏳ Año 1 (Realizar 1 cuadro por cada año) 
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: #eceff1; width: 35%; font-weight: 600;">Periodo (anual, semestral, etc.)</td>
+            <td>[Frecuencia de medición en año 1]</td>
+        </tr>
+        <tr>
+            <td style="background-color: #eceff1; font-weight: 600;">Dato de la Meta Año 1</td>
+            <td>[XX.XX] con dos decimales</td>
+        </tr>
+        <tr>
+            <td style="background-color: #eceff1; font-weight: 600;">Línea Base</td>
+            <td>[VB —— ]</td>
+        </tr>
+    </table>
+    
+    <!-- EJEMPLO ADICIONAL: AÑO 2 (opcional, solo para ilustrar) 
+    <table style="margin-top: 1rem;">
+        <tr><td colspan="2" style="background-color: #b0bec5;">Año 2 ...</td></tr>
+    </table>  -->
+    
+    <!-- ================================================= -->
+    <!-- 2. ALINEACIÓN DE LA META (Pág. 3)                -->
+    <!-- ================================================= -->
+    <table style="margin-top: 2rem;">
+        <tr>
+            <td colspan="2" style="background-color: #1e3a5f; color: white; font-size: 1.1rem;">
+                🎯 2. ALINEACIÓN DE LA META
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 30%; background-color: #e1eef6; font-weight: 600;">2.1 Meta Plan Institucional</td>
+            <td>[indicador / resultado esperado]</td>
+        </tr>
+        <tr>
+            <td style="background-color: #e1eef6; font-weight: 600;">2.2 Meta Plan Sectorial</td>
+            <td>[alineación sectorial]</td>
+        </tr>
+        <tr>
+            <td style="background-color: #e1eef6; font-weight: 600;">2.3 Objetivo del PND</td>
+            <td>[objetivo del Plan Nacional de Desarrollo]</td>
+        </tr>
+        <tr>
+            <td style="background-color: #e1eef6; font-weight: 600;">2.4 Política del PND</td>
+            <td>[política asociada]</td>
+        </tr>
+        <tr>
+            <td style="background-color: #e1eef6; font-weight: 600;">2.5 Meta PND</td>
+            <td>[meta nacional]</td>
+        </tr>
+        <tr>
+            <td style="background-color: #e1eef6; font-weight: 600;">2.6 Meta ODS (Agenda 2030)</td>
+            <td>[ODS meta específica, ej. 3.4.1]</td>
+        </tr>
+    </table>
+    
+    <!-- ================================================= -->
+    <!-- 3. RESPONSABLES (firmas, según página 3)        -->
+    <!-- ================================================= -->
+    <div class="responsable-section">
+        <div style="font-size: 1.3rem; font-weight: 700; color: #0d3a4c; margin-bottom: 1rem;">🖊️ 3. RESPONSABLES</div>
+        <div style="display: flex; flex-wrap: wrap; gap: 2.5rem; justify-content: flex-start;">
+            <div>
+                <span style="font-weight: 700; background: #0b3b5c; color: white; padding: 0.2rem 1.2rem; border-radius: 20px;">Elaborado por</span>
+                <div style="margin-top: 0.7rem; padding-left: 0.3rem;">
+                    <div><strong>Nombre:</strong> _________________________</div>
+                    <div><strong>Cargo:</strong> _________________________</div>
+                    <div style="margin-top: 0.6rem;"><strong>Firma:</strong> _________________________</div>
+                </div>
+            </div>
+            <div>
+                <span style="font-weight: 700; background: #0b3b5c; color: white; padding: 0.2rem 1.2rem; border-radius: 20px;">Revisado por</span>
+                <div style="margin-top: 0.7rem; padding-left: 0.3rem;">
+                    <div><strong>Nombre:</strong> _________________________</div>
+                    <div><strong>Cargo:</strong> _________________________</div>
+                    <div style="margin-top: 0.6rem;"><strong>Firma:</strong> _________________________</div>
+                </div>
+            </div>
+            <div>
+                <span style="font-weight: 700; background: #0b3b5c; color: white; padding: 0.2rem 1.2rem; border-radius: 20px;">Aprobado por</span>
+                <div style="margin-top: 0.7rem; padding-left: 0.3rem;">
+                    <div><strong>Nombre:</strong> _________________________</div>
+                    <div><strong>Cargo:</strong> _________________________</div>
+                    <div style="margin-top: 0.6rem;"><strong>Firma:</strong> _________________________</div>
+                </div>
+            </div>
+        </div>
+        <div style="margin-top: 1.8rem; font-size: 0.85rem; color: #455a64; border-top: 1px solid #b0bec5; padding-top: 1rem;">
+            ⚖️ Elaboración: Secretaría Nacional de Planificación (2024) – conforme a guía metodológica.
+        </div>
+    </div>
+    
+    <!-- ================================================= -->
+    <!-- ANEXO DE ACTUALIZACIÓN (breve referencia 10.8)   -->
+    <!-- ================================================= -->
+    <hr>
+    <div style="background: #faf3e0; padding: 1.2rem; border-radius: 12px; margin-top: 1.2rem;">
+        <h3 style="color: #784421; margin-top: 0; display: flex; align-items: center; gap: 8px;">📌 10.8.1 Informe justificativo de actualización del Plan Institucional</h3>
+        <table style="border: 1px solid #ccb280; margin-bottom: 0;">
+            <tr><th style="background-color: #8d6e63; color: white;">Sección</th><th style="background-color: #8d6e63; color: white;">Descripción / propuesta</th></tr>
+            <tr><td><strong>Antecedentes</strong></td><td>[contexto de la modificación]</td></tr>
+            <tr><td><strong>Secciones a modificar</strong></td><td>[indicar tablas, metas]</td></tr>
+            <tr><td><strong>Justificación técnica</strong></td><td>[argumentos, nuevos cálculos]</td></tr>
+            <tr><td><strong>Propuesta de actualización</strong></td><td>[redacción concreta]</td></tr>
+            <tr><td><strong>Conclusiones y recomendaciones</strong></td><td>[hallazgos]</td></tr>
+            <tr>
+                <td style="background-color: #f5ebe0;"><strong>Firmas</strong></td>
+                <td style="background-color: #f5ebe0;">
+                    Elaborado por: Analista/Especialista  &nbsp;&nbsp; Revisado por: Autoridad de planificación<br>
+                    Aprobado por: Máxima autoridad de la entidad
+                </td>
+            </tr>
+        </table>
+    </div>
+    
+    <!-- pequeño pie de coherencia con páginas 51-54 -->
+    <div style="display: flex; justify-content: flex-end; margin-top: 2rem; font-size: 0.8rem; color: #607d8b; border-top: 1px solid #cfd8dc; padding-top: 1rem;">
+        Estructura conforme a guía metodológica de planificación · anexos 10.5 a 10.8 · Páginas 51-54.
+    </div>
+</div>
+<!-- explicación: ficha completa indicadores y metas, basada en PDF original -->
+</body>
+</html>
